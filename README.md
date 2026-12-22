@@ -2,7 +2,9 @@
 
 开上自己的车，甩开最多 **8 辆 AI 警车**。通缉等级越高，警车越会主动封路、包夹，甚至派出重型车迎面拦截。拉开 650 米后，还得躲开直升机的视线，撑到冷却结束。
 
-**[下载 0.12.1 · CM 安装包](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/download/v0.12.1/Pursuit-Lite-0.12.1-CM.zip)** · [发行说明与校验文件](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/tag/v0.12.1)
+**下载 0.12.1 的 CM 安装包**　[国内下载 · Gitee](https://gitee.com/lyzx666/assetto-corsa-pursuit-evolution/releases/download/v0.12.1/Pursuit-Lite-0.12.1-CM.zip) · [GitHub 下载](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/download/v0.12.1/Pursuit-Lite-0.12.1-CM.zip)
+
+发行说明与校验文件　[Gitee](https://gitee.com/lyzx666/assetto-corsa-pursuit-evolution/releases/tag/v0.12.1) · [GitHub](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/tag/v0.12.1)
 
 ![Imola 实机追捕，警车亮起警灯从红色 GT-R 侧面逼近](docs/images/imola-chase.jpg)
 
@@ -16,7 +18,7 @@
 
 ### 用 CM 安装
 
-1. 点击页首的下载链接，保存 **`Pursuit-Lite-0.12.1-CM.zip`**。在发行页手动下载时，展开 **Assets**，选文件名带 `-CM.zip` 的安装包。`.sha256` 用于校验，`Source code` 是源码归档。
+1. 任选页首的一个下载链接，保存 **`Pursuit-Lite-0.12.1-CM.zip`**。在 Gitee 发行页的「下载」或 GitHub 发行页的 **Assets** 中，选文件名带 `-CM.zip` 的安装包。`.sha256` 用于校验，`Source code` 是源码归档。
 2. 打开 CM，把完整 ZIP 拖进窗口，**无需解压**。点击右上角菜单，等安装队列识别出 **Pursuit Lite**，再点「安装」。
 3. 安装完成后退出并重新打开 CM。依次进入 **驾驶 → 单机游戏 → 快速游戏 → MORE → Custom modes → Pursuit Lite**。如果已经看到 **PURSUIT LITE** 标签，直接点它即可。
 4. 确认页面中央出现两列四行的下拉框。原版 Pursuit 可以保留，加载旧预设可能会切回原版。建议为 Lite 单独保存预设。
