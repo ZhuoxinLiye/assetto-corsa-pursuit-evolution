@@ -2,7 +2,9 @@
 
 ## Pursuit Evolution 0.15.0 R7 主包
 
-**[Gitee 下载主包](https://gitee.com/lyzx666/assetto-corsa-pursuit-evolution/raw/main/downloads/Pursuit-Evolution-0.15.0-R7-Main.zip) · [GitHub 下载主包](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/download/v0.15.0-R7/Pursuit-Evolution-0.15.0-R7-Main.zip)** · [仓库备用下载](downloads/Pursuit-Evolution-0.15.0-R7-Main.zip) · [SHA-256 校验](downloads/Pursuit-Evolution-0.15.0-R7-Main.zip.sha256)
+**[Gitee 下载主包（需登录）](https://gitee.com/lyzx666/assetto-corsa-pursuit-evolution/raw/main/downloads/Pursuit-Evolution-0.15.0-R7-Main.zip) · [GitHub 下载主包](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/download/v0.15.0-R7/Pursuit-Evolution-0.15.0-R7-Main.zip?download=1)** · [仓库备用下载](downloads/Pursuit-Evolution-0.15.0-R7-Main.zip) · [SHA-256 校验](downloads/Pursuit-Evolution-0.15.0-R7-Main.zip.sha256)
+
+[GitHub 发行页](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/tag/v0.15.0-R7) · Gitee 未登录下载大文件可能提示 403，请先登录或使用 GitHub 下载。
 
 本次发布包含英文预录无线电和中英字幕，实时语音扩展暂未公开。**请下载文件名以 Main.zip 结尾的安装包**，解压后把 extension 和 apps 合并到含 acs.exe 的游戏根目录。仓库根目录的 extension 是旧版 Lite。
 
