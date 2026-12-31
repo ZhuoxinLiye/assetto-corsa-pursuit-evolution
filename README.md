@@ -1,6 +1,10 @@
 # Pursuit Evolution · 神力科莎单人追捕
 
-**R7 玩家文档已上线，当前公开安装包仍为 Lite 0.12.1。** 已安装 Lite 的玩家可以保留原模式。拿到 R7 主包后，在 CM 选择 Pursuit，两版可以分别启动。
+## Pursuit Evolution 0.15.0 R7 主包
+
+**[Gitee 下载主包](https://gitee.com/lyzx666/assetto-corsa-pursuit-evolution/raw/main/downloads/Pursuit-Evolution-0.15.0-R7-Main.zip) · [GitHub 下载主包](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/download/v0.15.0-R7/Pursuit-Evolution-0.15.0-R7-Main.zip)** · [仓库备用下载](downloads/Pursuit-Evolution-0.15.0-R7-Main.zip) · [SHA-256 校验](downloads/Pursuit-Evolution-0.15.0-R7-Main.zip.sha256)
+
+本次发布包含英文预录无线电和中英字幕，实时语音扩展暂未公开。**请下载文件名以 Main.zip 结尾的安装包**，解压后把 extension 和 apps 合并到含 acs.exe 的游戏根目录。仓库根目录的 extension 是旧版 Lite。
 
 **[从 Lite 转到 R7](docs/R7/Lite迁移指南.md)** · [R7 特性声明](docs/R7/特性声明.md) · [图文玩家手册](docs/R7/使用说明.md) · [离线 HTML](docs/R7/玩家手册.html) · [文档及原图 ZIP](docs/Pursuit-Evolution-0.15.0-R7-Docs.zip)
 
@@ -8,7 +12,11 @@ R7 包含经典自由追捕、里程碑、递送、限时突围、夜间热度�
 
 ![R7 玩法预览，开发测试期间脚本触发的实机追捕画面](docs/R7/images/unbound-active.jpg)
 
+---
+
 ## Pursuit Lite 0.12.1 下载与使用
+
+**以下教程仅适用于旧版 Lite。** R7 玩家请参阅上方图文手册。
 
 开上自己的车，甩开最多 **8 辆 AI 警车**。通缉等级越高，警车越会主动封路、包夹，甚至派出重型车迎面拦截。拉开 650 米后，还得躲开直升机的视线，撑到冷却结束。
 
