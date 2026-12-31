@@ -6,7 +6,15 @@
 
 [GitHub 发行页](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/tag/v0.15.0-R7) · Gitee 未登录下载大文件可能提示 403，请先登录或使用 GitHub 下载。
 
-本次发布包含英文预录无线电和中英字幕，实时语音扩展暂未公开。**请下载文件名以 Main.zip 结尾的安装包**，解压后把 extension 和 apps 合并到含 acs.exe 的游戏根目录。仓库根目录的 extension 是旧版 Lite。
+主包自带英文预录无线电和中英字幕。**请下载文件名以 Main.zip 结尾的安装包**，解压后把 extension 和 apps 合并到含 acs.exe 的游戏根目录。仓库根目录的 extension 是旧版 Lite。
+
+## 可选扩展 · Live Voice 实时无线电
+
+**[GitHub 完整 ZIP（159.4 MiB）](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/download/v0.15.0-R7/Pursuit-Evolution-0.15.0-R7-Live-Voice.zip?download=1) · [Gitee 三卷下载与安装说明](downloads/Live-Voice/README.md)**
+
+先装 R7 主包，退出游戏，再将扩展的 extension 合并到游戏根目录。进入「Pursuit 设置 → 无线电与音效」，开启警方无线电和 Live Voice 即可听到本机合成的车型、地名与现场报告。主包内早期手册写的“暂未公开”已过时。
+
+## 玩家指南
 
 **[从 Lite 转到 R7](docs/R7/Lite迁移指南.md)** · [R7 特性声明](docs/R7/特性声明.md) · [图文玩家手册](docs/R7/使用说明.md) · [离线 HTML](docs/R7/玩家手册.html) · [文档及原图 ZIP](docs/Pursuit-Evolution-0.15.0-R7-Docs.zip)
 
