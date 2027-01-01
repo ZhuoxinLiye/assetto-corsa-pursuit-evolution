@@ -7,7 +7,7 @@
 1. 在 CM 打开 Pursuit Lite，截下原来的八项设置。把旧快速赛事另存为「Lite 原配置」。想沿用车辆时，把对手名单单独保存为 Race Grids 车阵。
 2. 退出游戏和 CM。在 Steam 库中右键 Assetto Corsa，选择「管理 → 浏览本地文件」，确认这里有 `acs.exe`。保留 `extension\lua\new-modes\pursuit-lite`。
 3. 以前还装过完整版或开发版的玩家，先把已有的 `extension\lua\new-modes\player-pursuit` 和 `apps\lua\PursuitConfig` 移到游戏目录外，并备份 `cache\pursuit`。只安装过 Lite 可跳过这一步。
-4. 解压 `Pursuit-Evolution-0.15.0-R7-Main.zip`，把 **extension 和 apps 两个文件夹**合并到游戏根目录。不要将文件拷进 pursuit-lite，也不要把旧目录改名。确认主包运行正常后，可另装 R7 Live Voice 实时语音扩展。
+4. 打开 CM，直接拖入完整的 `Pursuit-Evolution-0.15.0-R7-Main.zip`，无需解压。点右上角菜单，展开 **Found 2 item**，确认勾选 **Pursuit** 和 **Pursuit Config** 后点该任务的「安装」。只识别一项时，请看手册第 01 节手动安装。不要把新版文件放进 pursuit-lite。
 5. 重启 CM，进入「驾驶 → 单机游戏 → 快速游戏 → MORE → Custom modes」，选 **Pursuit**。选择 Imola，添加 4 辆普通 AI，或只载入之前保存的 Race Grids。载入完整 Lite 快速赛事可能把模式切回 Lite。
 6. 将「初始玩法模式」设为 **0 经典自由追捕**。进游戏打开右侧「Pursuit 设置 → 玩法模式」，关闭「启用巡航违规触发」。驶出维修区，加速到 35 km/h 以上，体验接近 Lite 的直接起追。
 7. 保存一份新的「R7 经典追捕」快速赛事。以后用两份预设分别启动。若使用 2REAL，请关闭它的 Police Chases，避免两套警力同时出现。

@@ -8,6 +8,8 @@
 
 ## 安装
 
+**只有 Main.zip 主包直接拖进 CM。** Live Voice 扩展请手动解压。
+
 1. 先装 [R7 主包](../../README.md)，退出游戏。Lite 玩家请先按[迁移指南](../../docs/R7/Lite迁移指南.md)切换到 Pursuit。
 2. 如已安装旧扩展，把游戏目录下的 `extension/lua/new-modes/player-pursuit/tts` 移出备份，保留主包的 `audio/radio`。
 3. 把扩展解压出的 `extension` 合并到含 `acs.exe` 的游戏目录。确认存在 `extension/lua/new-modes/player-pursuit/tts/pursuit-voice.exe`。
