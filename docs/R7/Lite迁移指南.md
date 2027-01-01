@@ -1,6 +1,6 @@
 # 从 Pursuit Lite 0.12.1 迁移到 Pursuit Evolution 0.15.0 R7
 
-**Lite 可以保留。** 两个模式在 CM 里分别叫 **Pursuit Lite** 和 **Pursuit**。R7 需要完整的 Main 主包。文档包只包含说明和图片，仅有 Lite 安装包时请继续使用 Lite。
+**Lite 可以保留。** 两个模式在 CM 里分别叫 **Pursuit Lite** 和 **Pursuit**。R7 需要完整的 Main 主包。图文手册和迁移说明均在主包中。下载 Main.zip 即可开始。
 
 ## 一次切换成功
 
