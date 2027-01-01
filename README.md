@@ -2,7 +2,9 @@
 
 **0.15.0 R7**　开自己的车，在熟悉的赛道上甩开警方、护送包裹或与 AI 车手争夺名次。
 
-**[下载主包 · GitHub](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/download/v0.15.0-R7/Pursuit-Evolution-0.15.0-R7-Main.zip?download=1&manual=cm-r7)　｜　[国内下载 · Gitee，需登录](https://gitee.com/lyzx666/assetto-corsa-pursuit-evolution/raw/main/downloads/Pursuit-Evolution-0.15.0-R7-Main.zip?manual=cm-r7)**
+**[下载主包 · GitHub](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/download/v0.15.0-R7/Pursuit-Evolution-0.15.0-R7-Main.zip?download=1&v=b12dff68)　｜　[国内下载 · Gitee，需登录](https://gitee.com/lyzx666/assetto-corsa-pursuit-evolution/raw/main/downloads/Pursuit-Evolution-0.15.0-R7-Main.zip?v=b12dff68)**　[SHA-256 校验](downloads/Pursuit-Evolution-0.15.0-R7-Main.zip.sha256)
+
+**R7 装备更新**　钉刺带分段展开，后轮压过才会触发。眩晕地雷新增落地回弹和放电效果，涡轮推力、尾焰和声音随油门变化。七件装备共更新 13 种音效。已安装旧版 R7 的玩家请备份后重新安装主包，已装的实时语音扩展无需重装。
 
 只下主包，直接拖入 Content Manager 安装。双击包内 **玩家手册.html** 查看图文教程、全部玩法和 Lite 迁移指南。需要动态语音时再下载 [Live Voice 扩展](https://github.com/ZhuoxinLiye/assetto-corsa-pursuit-evolution/releases/download/v0.15.0-R7/Pursuit-Evolution-0.15.0-R7-Live-Voice.zip?download=1) 或 [Gitee 分卷](downloads/Live-Voice/README.md)。
 
